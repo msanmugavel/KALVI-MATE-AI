@@ -35,6 +35,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun KalviMateApp() {
     var selected by remember { mutableStateOf("Home") }
